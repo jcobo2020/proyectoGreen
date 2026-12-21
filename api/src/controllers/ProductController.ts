@@ -35,6 +35,14 @@ import { ProductService } from '../services/ProductService';
  *           maximum: 100
  *           default: 50
  *         description: Tamaño de página (1-100)
+ *       - in: query
+ *         name: name
+ *         schema:
+ *           type: string
+ *           maxLength: 255
+ *         description: >
+ *           Filtra por «Producto» mientras se escribe: empieza por lo escrito, sin distinguir
+ *           mayúsculas ni acentos. Es texto, no un patrón. Vacío o solo espacios, no filtra.
  *     responses:
  *       200:
  *         description: Lista de productos activos
@@ -57,7 +65,7 @@ import { ProductService } from '../services/ProductService';
  *                   type: integer
  *                   description: Tamaño de página
  *       400:
- *         description: page o pageSize fuera de rango o no enteros
+ *         description: page o pageSize fuera de rango o no enteros, name de más de 255 caracteres, o un filtro que llega como objeto o lista
  *         content:
  *           application/json:
  *             schema:
@@ -80,7 +88,9 @@ export class ProductController {
           ? parseInt(req.query['pageSize'] as string, 10)
           : 50;
 
-      const result = await this.productService.listActive({ page, pageSize });
+      const name = req.query['name'] as string | undefined;
+
+      const result = await this.productService.listActive({ page, pageSize, name });
       res.status(200).json(result);
     } catch (err) {
       next(err);

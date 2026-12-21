@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import { ProductModel, IProduct } from '../models/product';
+import { ProductModel, IProduct, PRODUCT_NAME_COLLATION } from '../models/product';
 import { IProductCatalog, PublicProduct } from '../lib/ports';
 import { TransactionContext, unwrapSession } from '../lib/transaction';
 
@@ -8,6 +8,8 @@ export { PublicProduct };
 export interface ListProductsOptions {
   page: number;
   pageSize: number;
+  /** Texto por el que empieza el nombre; vacío o solo espacios, no filtra. */
+  name?: string;
 }
 
 export interface ListProductsResult {
@@ -28,14 +30,35 @@ export function toPublicProduct(doc: IProduct): PublicProduct {
   };
 }
 
+/** Mayor carácter para la intercalación: cierra el rango de «empieza por». */
+const NAME_RANGE_END = '￿';
+
+/** Función pura: lo escrito sin espacios en los extremos (vacío = no filtra). */
+export function normalizeNamePrefix(name: string | undefined): string {
+  return (name ?? '').trim();
+}
+
 export class ProductService implements IProductCatalog {
   async listActive(options: ListProductsOptions): Promise<ListProductsResult> {
     const { page, pageSize } = options;
 
-    const filter = { active: true };
-    const total = await ProductModel.countDocuments(filter);
+    const prefix = normalizeNamePrefix(options.name);
+    // «Empieza por» como rango bajo la intercalación del índice (sin mayúsculas ni acentos):
+    // lo escrito es un valor, nunca un patrón, y la consulta usa el índice.
+    const filter: Record<string, unknown> = { active: true };
+    if (prefix) {
+      filter['name'] = { $gte: prefix, $lt: prefix + NAME_RANGE_END };
+    }
 
-    const docs = await ProductModel.find(filter)
+    const countQuery = ProductModel.countDocuments(filter);
+    const findQuery = ProductModel.find(filter);
+    if (prefix) {
+      countQuery.collation(PRODUCT_NAME_COLLATION);
+      findQuery.collation(PRODUCT_NAME_COLLATION);
+    }
+    const total = await countQuery;
+
+    const docs = await findQuery
       .sort({ name: 1, sku: 1 })
       .skip((page - 1) * pageSize)
       .limit(pageSize)
