@@ -282,6 +282,31 @@ describe('GET /api/products — 400 validación de query', () => {
     expect(res.body.details.some((d: { field: string }) => d.field === 'pageSize')).toBe(true);
   });
 
+  it('400 · el message de cada dato lo nombra como lo ve la persona', async () => {
+    const res = await request(app)
+      .get(`/api/products?page=0&pageSize=200&name[$ne]=x`)
+      .set('Authorization', `Bearer ${validToken}`);
+
+    expect(res.status).toBe(400);
+    const msg = (field: string): string =>
+      res.body.details.find((d: { field: string }) => d.field === field).message;
+    expect(msg('page')).toMatch(/^Número de página /);
+    expect(msg('pageSize')).toMatch(/^Tamaño de página /);
+    expect(msg('name')).toMatch(/^Producto /);
+    for (const d of res.body.details as Array<{ field: string; message: string }>) {
+      expect(d.message.startsWith(d.field)).toBe(false);
+    }
+  });
+
+  it('400 · name de más de 255 caracteres nombra «Producto»', async () => {
+    const res = await request(app)
+      .get(`/api/products?name=${'a'.repeat(256)}`)
+      .set('Authorization', `Bearer ${validToken}`);
+
+    expect(res.status).toBe(400);
+    expect(res.body.details[0].message).toMatch(/^Producto /);
+  });
+
   it('400 · parámetro de query desconocido', async () => {
     const res = await request(app)
       .get('/api/products?unknownParam=foo')
