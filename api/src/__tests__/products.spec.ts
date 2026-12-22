@@ -72,7 +72,7 @@ describe('GET /api/products — AC-06: catálogo de productos activos', () => {
     });
   });
 
-  it('200 · devuelve solo productos activos con precio y disponibilidad', async () => {
+  it('[AC-001] 200 · devuelve solo productos activos con precio y disponibilidad', async () => {
     await ProductModel.create([
       { sku: 'SKU-A', name: 'Producto A', unitPrice: 10.5, available: 100, active: true },
       { sku: 'SKU-B', name: 'Producto B', unitPrice: 20.0, available: 0, active: true },
@@ -335,7 +335,7 @@ describe('GET /api/products — 400 validación de query', () => {
 // ────────────────────────────────────────────────────────────────────────────────
 
 describe('GET /api/products — RN-06: 401 sin token válido', () => {
-  it('401 · sin cabecera Authorization', async () => {
+  it('[AC-003] 401 · sin cabecera Authorization', async () => {
     const res = await request(app).get('/api/products');
 
     expect(res.status).toBe(401);

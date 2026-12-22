@@ -1,7 +1,7 @@
 {
   "schemaVersion": 7,
   "workItemCode": "WI-R1-API-GET-PRODUCTS-001",
-  "summary": "GET /api/products ya existía con el filtro `name` (empieza por lo escrito, sin distinguir mayúsculas ni acentos, índice con collation) y sus pruebas. Con el pack v4 ajusté el message de cada dato en el 400 para que lo nombre como lo ve la persona («Número de página», «Tamaño de página», «Producto») y añadí pruebas que lo fijan; evidencia regenerada.",
+  "summary": "Pack v6: el código no cambió; solo puse [AC-001] y [AC-003] en el nombre de las pruebas que ya los demostraban, para que el programa de comprobación las encuentre (5 de 5). GET /api/products ya existía con el filtro `name` (empieza por lo escrito, sin distinguir mayúsculas ni acentos, índice con collation) y sus pruebas. Con el pack v4 ajusté el message de cada dato en el 400 para que lo nombre como lo ve la persona («Número de página», «Tamaño de página», «Producto») y añadí pruebas que lo fijan; evidencia regenerada.",
   "criteria": [
     { "id": "AC-001", "status": "covered", "note": "products.spec.ts: 200 con la lista de activos y el sobre {items,total,page,pageSize}." },
     { "id": "AC-003", "status": "covered", "note": "products.spec.ts: 401 sin token, con firma inválida, caducado, con alg none, y 401 con ?name sin credencial." },
@@ -31,6 +31,7 @@
   "deviations": [
     { "description": "`total` cuenta los activos que cumplen el filtro `name`, no todos los activos.", "reason": "La paginación necesita el total filtrado; el contrato dice «cuántos activos hay». Una persona respondió que no está decidido: el supuesto queda declarado tal cual.", "respondeA": "spec" },
     { "description": "Con ?name el orden usa la misma collation del filtro (sin mayúsculas ni acentos); sin ?name el orden es el de antes.", "reason": "Un rango bajo collation y su sort comparten el índice; no cambié el orden del listado sin filtro.", "respondeA": "otra" },
+    { "description": "El validador existente responde 400 a un parámetro de query desconocido (no está en §2).", "reason": "Ya estaba en el repo; no lo cambié porque este work item no debe alterar lo que ya hace. Queda declarado por si la spec debe recogerlo o quitarlo.", "respondeA": "spec" },
     { "description": "El proyecto no tiene script de lint en api/package.json; no se pudo pasar.", "reason": "No existe `lint` en los scripts ni configuración de ESLint.", "respondeA": "otra" }
   ],
   "evidence": [
