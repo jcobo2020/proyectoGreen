@@ -1,0 +1,3532 @@
+
+> greenfield-api@1.0.0 test
+> jest --runInBand --forceExit --coverage --coverage --coverageReporters=text --coverageReporters=json-summary
+
+PASS src/__tests__/customers.spec.ts (6.752 s)
+  ● Console
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":401,"duration":5,"requestId":"55cae9c7-bb08-491c-b63a-7d406c6e322d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":401,"duration":0,"requestId":"04d88827-d2f4-43e6-94df-0396902a10e6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9541d24b3e2fe76b3ad","status":401,"duration":0,"requestId":"08297fac-f7b4-43dd-9d56-761440a0dc9a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9541d24b3e2fe76b3ad","status":401,"duration":0,"requestId":"cf9c8cea-d79b-493a-9946-b9d0f4de5993"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":401,"duration":1,"requestId":"4390f58e-00c1-4bd7-9acf-f7b8d4a97952"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":401,"duration":0,"requestId":"f5257243-6a88-4b26-831a-29f0b1e6c7ff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9541d24b3e2fe76b3ad","status":401,"duration":0,"requestId":"b5024904-f988-427e-be42-8b6e770bb166"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9541d24b3e2fe76b3ad","status":401,"duration":1,"requestId":"7eb7d39c-8ec0-4f9a-804c-3612ed471535"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":401,"duration":1,"requestId":"43664707-5f79-42f8-8c4d-792cc20acd1e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":401,"duration":0,"requestId":"09ce1ef7-81bc-4683-9afa-9bf3199d3959"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9541d24b3e2fe76b3ad","status":401,"duration":0,"requestId":"a976de23-7103-4d61-a790-5b21dc1c8148"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9541d24b3e2fe76b3ad","status":401,"duration":0,"requestId":"15a67f4c-c35b-4c27-b068-918142931865"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":401,"duration":0,"requestId":"9030d9d5-e872-4f7b-9f23-c59bb5fe7a29"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":401,"duration":0,"requestId":"1f24c6c7-67a4-4f4c-9ae0-7c850366bdf5"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":401,"duration":0,"requestId":"8b753f7d-13f6-476c-8bc5-363204c23dc8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9561d24b3e2fe76b3fa","status":404,"duration":1,"requestId":"099f8f02-0203-4f2b-8e05-bd419a3841a8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":401,"duration":0,"requestId":"c84757e2-af19-4f16-b8bb-3c5ccd55fa10"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab9561d24b3e2fe76b400","status":404,"duration":15,"requestId":"9d9a002f-cf45-4ba0-b712-94090d6651a9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":500,"duration":14,"requestId":"b113d12d-334f-4962-9047-ee5a0b1c7595"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":29,"requestId":"e3dbeefa-5245-499f-9b5a-26b33ddf267e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"c36c40b6-7899-4ac5-855b-2c6b7ad9203d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"e7d080c8-b510-495d-b239-fa63dc3d6e72"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"a302609a-d65d-49b0-bdc8-c200f29bb2fc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"484e6d64-c6eb-40b2-9643-5580dcd67f56"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"336269d2-9025-4c26-b6fe-4bf1acf5bbd0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-003"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"5cb23a72-5d81-42cd-a047-7cd21e82afc8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"52fd203a-dd20-4dc9-9e93-cf31b3b4f8dc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"76048593-6016-427f-853b-3837fc6b85e6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"4f7aaf97-4723-43b2-87f5-5ec17737b219"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9561d24b3e2fe76b456","status":200,"duration":9,"requestId":"cab73739-3745-4921-81fe-f83c41979efd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"11591087-40a2-41f2-870a-76277031c5c2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":17,"requestId":"2169aac9-b2ab-4f91-b180-cd62367cce3d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":19,"requestId":"3921b718-8c5d-4db4-98cf-25b20bdc4dca"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":23,"requestId":"127ea68b-8258-49a3-a53d-27727574d367"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-004"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":27,"requestId":"3c685c87-9f3e-428c-96ac-3c37547f63f5"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-003"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":31,"requestId":"ac5ccb69-ca8a-4d86-8dc3-1ffee6fd40c3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-009"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":26,"requestId":"01210761-404f-49ab-b966-1074de5c825e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-007"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":29,"requestId":"a57c2757-7035-4291-bcd5-0dfbd4ed6376"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-012"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":27,"requestId":"faaa6156-b090-4571-90ea-bb695db495c8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-005"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":31,"requestId":"b2341a77-e0b3-4cf1-b8dd-1af543f28b21"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-010"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":27,"requestId":"326a7579-642c-4c7a-bf1c-22ac471532f4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-006"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":30,"requestId":"fbe13001-755b-4929-a977-065aa1fb0752"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-011"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":28,"requestId":"bd2a3542-2708-4d4c-9a65-90ef092f81cf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-008"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":30,"requestId":"e6a079e8-6ec0-45c7-a042-06a670d6818a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-015"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":32,"requestId":"95bedebd-6bcc-4cbf-b693-96882befe14e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-014"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":29,"requestId":"be2b1fc8-2056-4e68-9053-8ae0899277a8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-016"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":31,"requestId":"6fbd32ee-4114-40f9-8016-129a62392094"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-013"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":26,"requestId":"6334799b-e641-48c1-a419-995c7ec09865"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-017"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":26,"requestId":"3cbc4a22-17a7-4198-81f6-4fd21bd9a30f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-018"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":28,"requestId":"8bdf0da9-8b42-46f8-bf4f-502886371926"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-019"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":32,"requestId":"a0fc7b77-7bb9-4eb3-98f5-258efc605da4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-020"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":29,"requestId":"0b760e08-6392-4f07-93ff-0838a8252715"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"404d0413-1b7e-4fd9-aea8-041917d54e80"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":409,"duration":1,"requestId":"775061f9-f70b-4db4-90bb-110c1ce1ca19"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"b38b3f9b-800c-4de6-8f12-a8281cb73614"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":409,"duration":14,"requestId":"122b1284-a062-40df-a125-bf3f448373f9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"7700d4ea-2554-432c-8bbe-d6a648e0496b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"7123ad59-398f-4dc1-9599-3a6e9174e463"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"47f3e0ea-34dc-4270-aae3-26f47689dd61"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"c94ca096-ea85-46b8-94d5-749221948023"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"652ca9a6-9f7c-48b5-af6a-ea4b7ac6abf1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"aa370ca7-545f-478f-8c63-a7d6578b5eba"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"c066c7d4-2493-4000-b036-a498b4074d78"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"20ba02a2-723a-4473-a7a4-1a7b0a5344ae"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"66a44c2d-5820-4274-bc2c-830acd0248f1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"6127120e-1b20-4df7-ba3a-b0cf5880e1c4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"ac762852-fce3-461f-937f-7724eace71b9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"4a91ae42-a11c-4e67-9155-6533af6961f9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"d05b89aa-cd40-4c09-a611-791d7f7d8edf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"537d3b47-82a2-44ee-8a64-54a54ff2b9fc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"e36cc4a2-da99-4aad-96f6-ccd5fe4c1f4e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"3f4c8cff-9b29-4e1c-8a22-9bb272b61d5d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"e34d7931-5183-4020-80ea-715d7412327f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"50268746-ea91-4250-aa68-111b60607fb2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"aea53027-f763-4958-b493-ad2e55754235"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"8006b294-5d48-4406-97fe-347eee143b5c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"fbf2ac08-d419-41ec-aac3-fea492b336a4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"918ca59b-5653-4535-87ac-e2d3bcc80fa4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"5c1ecf0d-c8bb-4c59-a636-0c42136b614e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"ac87089d-b42e-4040-927a-f6a5237d9be6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":16,"requestId":"45ae5bae-124b-451d-b67c-ac14082502bb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"ee22f64f-70b8-4f13-bb65-b8c363eea9ff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"c9de0462-9761-4e90-a63b-02a88ccab68b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"6df25d5d-36b0-4e7b-a520-c057c7842151"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"fab1ecbe-c43a-43b3-8676-85e53cb5dd24"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"4326bd04-9598-4f77-9dae-ce9fd0ca69d9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"dd2168db-c74a-4344-a4b4-a2785a017e73"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"13d20b40-f0d2-4f7a-b302-55805e0d3a13"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"b1d866f4-269f-4e6b-b9c7-0cafebe69e93"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"0c2a9638-2f5a-40cd-9dee-03e2c7d5aed1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"d8f8c621-60bc-40ff-b7ba-d978f1d46789"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"c8a553ea-7085-4eee-b5da-a60b475e3f9d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"99bc9a54-e99d-4150-9ce0-c7efb0abfefe"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"9e0eb6ad-5873-4269-97d3-e92396ef6d1e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"ac419555-cf41-4758-9692-df61a1314644"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"35f8e735-e0a0-494e-90de-d65d0fadf3f6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"82f0e698-babe-4aae-9b2f-05515307c24e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"858cb7ce-4f0d-4e59-80c4-35d2640c0a75"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"19809a8a-86c5-44ab-9287-03caf092e676"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"6d54e2ac-4845-4d4b-9a0f-e787d5ac3e51"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"c237001f-b5e9-4d6f-b2d7-822846c1dd80"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"e2433c71-545f-4a4e-b4f6-10b371c7a70f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"9ffdc340-ce0f-4348-815e-df1af9ee6b85"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"09ae6f41-25a9-4419-9f80-aaf5bda84665"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"a2b4fb08-9249-468b-9112-9b3680f50d88"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"718b7000-e46e-4c5d-a3ce-da26fc895378"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":2,"requestId":"9618f54c-74c9-4e08-a4e2-758de48aa9dc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":2,"requestId":"217346b7-5a48-4fd9-bb41-b89a33a8436e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":0,"requestId":"f2bde631-aabb-42e8-8953-04ce8a123eca"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":400,"duration":1,"requestId":"78734658-2015-4bb0-8ce6-0df7f276cfb1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"cec751c7-75d2-4c5c-86fc-d6a92acd39df"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"b23de235-2967-4d5a-b4c2-c72a63629e8b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"bc83a70a-bc91-444c-b751-79f7eacfa9bd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":11,"requestId":"bc21657e-1057-4947-ae8a-3ed40db59823"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-003"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"2826958c-5d4e-47d5-ac95-53f830f09248"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"9ad12d5c-473b-4c16-a4aa-eeab1ddb6ec1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":1,"requestId":"f4114c9e-006a-445f-a8a9-b5f3670eda85"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"4ca258d9-fe4e-4b57-9894-9095b6d155af"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"228ea17b-668b-4870-9b44-f7bd421fbaa3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-003"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"26a726f0-8d9d-47fd-a42d-6de33331ca84"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":1,"requestId":"1abb986d-f71c-4b7c-964d-7036a9297a9a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"c6f92618-186c-4ca6-a34a-abc173d2ca06"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"a72cd94e-bd48-4b85-bac4-f48306ed55a0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":1,"requestId":"f28a088d-4bfe-4ade-abff-b01cd416c20d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"cd5fe20d-4e5a-497c-be04-18aca3f21456"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"4d966573-5f8d-4f79-a4b2-2a7b710011a2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"897aee4b-8715-4d8a-a499-dfd54c65ce77"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"6e3738e8-f19c-4dbe-a24e-188bf91e2b76"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"312cf9dd-8236-4d05-8659-4e843301e8ff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":400,"duration":0,"requestId":"2294cebb-9e6a-456d-ae18-16a1ec206ace"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"7ecfa1c9-dac5-46e2-9c6e-af677ac41ff7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"a97cf8d2-7b16-401c-a04e-9e7008320e3e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"f4b5ae1b-280e-4851-82c9-1d52fb2a462c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":1,"requestId":"a3352075-e599-44fb-a613-5c9e258ea556"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"7b2e0685-b4a2-431a-bb8f-8adbb634753b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"0cecdbef-cc49-47c3-a1e2-a8e3c69bcc32"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"ca98d7a1-69bb-4598-9c44-b0621c0a5f2c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"46bf0cc9-c17f-4b03-8152-daeede3b6d90"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"4c2f4b9d-8471-4428-9e7f-652302173ac9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"27267a5a-2880-4534-b82e-acd9092d26ff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":500,"duration":15,"requestId":"f6722c74-316e-4993-9ad8-e605ef830135"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"dbabd386-ac78-4d78-8e78-86104ac9a542"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"86507c1c-c908-404d-b95c-322dfd9a6466"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"62d52f41-acdd-4bd3-a065-ddcd65d522e0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"34bc538e-39b7-43f1-b7c0-9db0fa16c8ba"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"4110881a-52cd-4a96-8f99-d3f55b9aed5f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":200,"duration":2,"requestId":"f164789f-b30f-42ad-9eca-acb17e2a9531"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9571d24b3e2fe76b6b3","status":200,"duration":1,"requestId":"4bd6172b-1c5f-431f-8a55-a316ee3a6d48"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"bd0a067c-2b6b-44ed-87d5-1e3c8fc31702"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"0dcff872-598e-4b5b-9d69-b8b2d3ce7dc8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9571d24b3e2fe76b6cf","status":200,"duration":1,"requestId":"87865929-f9df-48b8-95c0-6d34774e306f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"e679e4bf-a988-4a3a-ba8d-6884d7fc04d1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9571d24b3e2fe76b6db","status":200,"duration":1,"requestId":"039b984c-ce7e-4f81-b2c9-771f8cd92eca"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"2a9be9a2-da4b-4158-a774-e01539a7d849"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9581d24b3e2fe76b6e7","status":200,"duration":2,"requestId":"0611285a-e20a-4e8c-ac3b-c74bf846acc1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"1e19b857-37b7-4550-ba4e-7ff2cc336934"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9581d24b3e2fe76b6f1","status":200,"duration":1,"requestId":"394de844-0a95-48b8-a9c4-e8edac540e92"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9581d24b3e2fe76b6f8","status":404,"duration":2,"requestId":"11b77e1b-88e8-4b1b-b261-6df9e8a86290"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/no-es-un-id","status":404,"duration":1,"requestId":"37fa1c5d-4fd7-4200-9e1f-ef338914b961"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"e23fbd3d-b500-4188-b72c-105af1bbc1a3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b704","status":200,"duration":8,"requestId":"417573e3-6dcc-415c-a49a-d8802a409b37"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"091d3b17-8df3-44d7-8449-1f2b28a572ee"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b712","status":200,"duration":7,"requestId":"6f02a3d0-9400-41f4-945d-8c99a9cc297e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"33980bfc-dd58-4422-b56e-a27feda5f267"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b71c","status":400,"duration":1,"requestId":"01cb4eea-8bdf-4237-ab3b-61a3f2bf5a88"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"fb9e0041-b825-4db1-930a-765d90e10bbd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b725","status":200,"duration":9,"requestId":"6da47af5-5fac-4706-9455-30b4f7677eab"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"bd9485dd-e0a5-4e84-811a-86334d26193b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b730","status":200,"duration":7,"requestId":"3a1161c9-48e2-4b0f-b8a8-0785b840e99d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"33bba3f7-f7a4-4c18-a675-91fbe5a751cb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b736","status":200,"duration":10,"requestId":"e4d6661b-7e12-4965-b8e9-bdadb358a829"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"bd3318cf-2630-472a-baab-7bd0bcb73847"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b740","status":200,"duration":8,"requestId":"0b438548-589f-4124-bb32-9baa57301156"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-002"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"ab91fa46-ef1b-488c-a3fa-de6d6fc85ee2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b746","status":200,"duration":7,"requestId":"cd23047e-a0a2-4d74-9f00-8de9aff951f3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"1b3aa981-27af-4d69-b968-83e90c36d39a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b750","status":400,"duration":0,"requestId":"8c216661-1664-4903-afa6-dbe21e968a9d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b757","status":404,"duration":2,"requestId":"2ee8a0f9-da9c-4b54-b721-23c22b0d31d1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/xyz","status":404,"duration":0,"requestId":"0470220b-92ca-41d4-ae96-6fe0397256c9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"67e0e8b5-4f42-4533-bcf8-06312a490b92"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b763","status":400,"duration":0,"requestId":"8904a19a-18c1-482a-b850-bd3450c82be6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b763","status":400,"duration":0,"requestId":"bcaafb12-6680-4793-901a-e4bb4b3ac739"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b763","status":400,"duration":1,"requestId":"ab1d7b6a-7bf8-4441-82d1-370092d10141"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"d2b3b6db-c0b5-43d9-84e0-db75b93f1bbb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b76b","status":400,"duration":0,"requestId":"80c141a4-62f0-48e3-93a1-26ba3fb53399"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b76b","status":400,"duration":1,"requestId":"52203916-8ac9-48ca-aaa0-616637c0690b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"71c5080c-0ac7-4beb-b8f5-5de975012621"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b773","status":200,"duration":8,"requestId":"230eea7b-6837-4c26-8481-387d13dfd005"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"e8fdbf90-5aea-4fb5-ad96-5cc121e524a2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b77d","status":400,"duration":1,"requestId":"e73f52f5-038d-452d-aecb-8bcb0b739db1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b77d","status":400,"duration":2,"requestId":"d154e025-b37c-4fb2-be9b-bf615d62ffac"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"e936a113-b134-44f2-bd4b-0df355b5182a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b786","status":400,"duration":1,"requestId":"10b6f068-3c67-41e1-890a-81e286255fd0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b786","status":400,"duration":1,"requestId":"1373801e-28b9-4fed-acc2-138b05269b72"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":14,"requestId":"7092935e-583c-4369-8f3a-1146dd77c044"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b793","status":200,"duration":7,"requestId":"798fe2c4-7b40-42c2-9e20-cb8f1f5a73da"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9581d24b3e2fe76b793","status":200,"duration":2,"requestId":"2a12a43c-f0ae-4957-8ca3-589c1dc1b1ff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":16,"requestId":"489e7e71-eff3-41c0-a5bd-eb5592ff7f85"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7a2","status":400,"duration":2,"requestId":"b4a0bd05-2563-4f00-b69a-9ac295ade8af"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"799b6e9b-7bad-463d-991b-1e459162eccc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7ad","status":400,"duration":2,"requestId":"a6dfdeff-8b38-41b9-9c7a-cad4195ee84a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"0760b56b-a041-4ba3-8e17-981def165cb0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7b9","status":200,"duration":7,"requestId":"76c514f5-f035-410f-b8d3-969db9861adf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":16,"requestId":"c8d7f52b-3ffc-4497-bf58-41c685f2a4e3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7c4","status":200,"duration":7,"requestId":"b1e67706-6b17-4b81-a7b6-ffe22f216431"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9581d24b3e2fe76b7c4","status":200,"duration":1,"requestId":"f421185c-0559-4e45-b538-8cfe05c6ad6d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"8a587284-c5de-46fd-a24a-86cdd9193df2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7d2","status":200,"duration":9,"requestId":"9d936c9c-f509-4030-ac93-9d5e68276880"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7d2","status":200,"duration":8,"requestId":"0eb3389c-2cb9-4b66-ab66-37a8b43ed6a8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7d2","status":200,"duration":7,"requestId":"87183d30-a7d2-4cd7-9dee-22bc6169cd0f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9581d24b3e2fe76b7d2","status":200,"duration":2,"requestId":"04fa872f-9e76-4f53-81fc-f6dd057b6cef"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":13,"requestId":"c0cc2c56-c025-46a8-a5e2-844547b1af26"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7e2","status":200,"duration":7,"requestId":"7047e43e-2565-4ff3-8d9a-938cff8923ab"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"cf08da9a-a5fe-4fb7-b552-26bb9ecf3cf5"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9581d24b3e2fe76b7ec","status":400,"duration":1,"requestId":"a01faa9e-9411-4581-b9ed-a6f5cc50671b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"19dc251e-023f-4ad8-9b30-fb655fccd314"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":409,"duration":1,"requestId":"d110680b-c927-469f-962d-dc1a26144be4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2026-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":16,"requestId":"a5637c64-87ec-4c4a-981e-79d4a455a289"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2030-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":12,"requestId":"24006b06-7e44-4f39-b7e4-d73c48caedc4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"customer_created","code":"PRO-2031-001"}
+
+      at CustomerService.log [as create] (src/services/CustomerService.ts:298:13)
+
+    console.log
+      {"method":"POST","path":"/api/customers","status":201,"duration":15,"requestId":"7ae4d0d0-d166-40b0-9f8d-d50b4c4a430d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers/6b2ab9591d24b3e2fe76b83c","status":500,"duration":1,"requestId":"2dc001ad-42fd-4f62-8959-a9dc35636326"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/customers/6b2ab9591d24b3e2fe76b841","status":500,"duration":1,"requestId":"950baf8c-63cc-456f-a946-5279195ef39d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/customers","status":500,"duration":0,"requestId":"7b199bcd-9856-41bd-9a67-cf2ce9b19470"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"DELETE","path":"/api/customers/6b2ab9591d24b3e2fe76b84b","status":404,"duration":0,"requestId":"c50fc6ab-a3e8-415d-8f01-1883b05c05dc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PATCH","path":"/api/customers","status":404,"duration":0,"requestId":"5b3dd6f8-12df-47f2-8afc-eeb57b8eb74b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PATCH","path":"/api/customers","status":401,"duration":0,"requestId":"2a6aa217-d1ea-469b-a812-861e6a83b470"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"DELETE","path":"/api/orders/6b2ab9591d24b3e2fe76b854","status":404,"duration":0,"requestId":"86e46c9b-b8d9-4f68-a273-6dfd875cc7a3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+PASS src/__tests__/seedExecutives.spec.ts
+  ● Console
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":11,"requestId":"ccfdda1e-aac6-4089-8fd2-fc88792e3cb0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"server_started","port":0}
+
+      at Server.<anonymous> (src/server.ts:12:13)
+
+PASS src/__tests__/stockAdjustments.spec.ts
+  ● Console
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":25,"requestId":"2dda251f-b278-42af-be30-aabd49cab6b8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":11,"requestId":"2246376c-5029-424d-90aa-6ed318e8ec98"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":409,"duration":5,"requestId":"bd8867da-9947-433c-8fcf-a377ea05b59c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":401,"duration":0,"requestId":"8082b45d-9551-454c-bde0-8bcae16c7632"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"7c813aa4-d536-4d35-a62a-9d9c83aa8f90"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"1ace7eba-48ea-4dfb-b4d8-b54a26b7f4bf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"8e9c96a9-0ada-4996-9017-003edb0c1eaa"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":6,"requestId":"cd5849ce-12da-4bfa-aba2-733ea2c4093a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"d8293ee6-a98b-44fa-9be0-9885aadd7523"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"43522f24-a34c-4f42-87b8-26e3f24ef727"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":7,"requestId":"09a32da0-5069-4d19-87e3-b9756c09b615"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":7,"requestId":"4c8d3634-483d-42b3-8792-283ba6694d8b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"6229c0bc-ec3d-4215-9316-0eb92eee616b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"a2b9675d-6a02-41d4-9567-0aa984a057ed"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"3323f798-083f-4e21-931d-20987c0c20f3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":4,"requestId":"889f58f9-680b-46c0-a8bd-300af4febc61"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":0,"requestId":"c53b68ff-b244-404b-9385-a23e38c28425"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":0,"requestId":"9df67acb-83ca-451d-baa6-7afd2c1f195e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":1,"requestId":"ed06ca76-165c-4c14-b2dd-e32ac66ab0e7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":9,"requestId":"84c33352-6f26-4097-beb8-22fbc2a2ee9b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"c1db3071-b804-4844-be68-efedcee1fbfc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":9,"requestId":"b56a1348-d036-444c-b191-36fb8dd6069b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":13,"requestId":"232b69cd-f702-4f87-a568-57a8603b2769"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":2,"requestId":"65f82e6e-0e81-43ab-85cc-c1dd5f5f4169"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":10,"requestId":"8d727078-c199-4cdd-9ba8-0635903b563f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":422,"duration":1,"requestId":"f561f94a-ffa2-49a2-af9b-82c5fda5af93"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":1,"requestId":"d14c11d2-3a73-4796-94b1-afad9e34df02"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"6c0746be-bed9-41f3-8cf1-dfdf273ea0be"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"0445a711-8297-4be8-8dd1-6d195c1c6a9f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":8,"requestId":"098bbd3b-0dea-4be7-a9ce-044da63fa512"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":400,"duration":2,"requestId":"884121ce-2c30-4743-ab53-eda1f20e7c5e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":409,"duration":5,"requestId":"3c8d24e8-4be7-4234-8220-3590037d3766"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"d6232661-a802-4fcb-8ce3-e10c0709032d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"045fe4d0-9328-4be9-90d5-5a4133fe53d4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":15,"requestId":"012de341-e4da-4269-a391-534ceb159a87"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":11,"requestId":"49ff32e3-8bd3-410a-b25c-c3327f757a2e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":17,"requestId":"7ffd2233-a056-4acb-a6e1-9645fc50af4e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":11,"requestId":"62310225-dd20-42da-8221-566c42117364"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":409,"duration":12,"requestId":"a086a164-1fc6-4e61-9c96-6e09026b2aac"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":3,"requestId":"c36d27a3-e83b-4d11-b536-312d050b3f33"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":3,"requestId":"8f295693-5539-4d9e-b17f-392c8efecd67"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":3,"requestId":"6401ad28-278c-4a59-bc78-69a2e701f83b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":2,"requestId":"8c4990eb-00e9-4cf7-b052-d972173312f5"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":3,"requestId":"fca97492-257c-4c46-bdb0-57f39a052f6c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":2,"requestId":"79280d62-a73e-4409-b42a-80f3beeed916"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":3,"requestId":"eb037e80-a76a-48d7-a402-38d16aeba4b2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":4,"requestId":"a7505b73-c87c-43f5-b36c-26af8fddd1a6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":5,"requestId":"c7fd7a78-20db-4606-b0f9-97886bc3ecd3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":401,"duration":0,"requestId":"b81006be-8a73-4d34-8260-b1c562309b69"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":1,"requestId":"190b8bc1-5679-40df-a5d7-12e84cac3eaa"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":1,"requestId":"c65d5d8a-f306-4de4-bcde-634e2a7fddff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":1,"requestId":"28570b6a-c84e-40a1-8240-410953748aa7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":1,"requestId":"b6f454d0-059a-45b5-a4d7-56efa80a5eb1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":0,"requestId":"b4c6d0f3-37d9-4909-9b9d-6053892d588d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":0,"requestId":"a1a3702a-3eb5-42c0-8d58-83c9766de22b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":0,"requestId":"1119559e-22da-4862-b4dd-4dd7e1b2fb13"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":0,"requestId":"b60b1a4b-4f76-44c3-8860-6e4246d70a9a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":400,"duration":1,"requestId":"b2c673eb-4380-4eb9-aa64-9e74ff16771d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"1f654be0-b5b0-4f5d-9da0-0a674bc90abe"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"ae09038d-12e0-49a9-a27d-f93ec35f3fbd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":1,"requestId":"c80ffb03-1cfb-4193-bdfe-f1931365ff31"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/6b2ab96197c0c08f79b22729","status":200,"duration":2,"requestId":"864f7c6d-e538-4570-8cba-76a105a62eb9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments","status":200,"duration":1,"requestId":"ba6d3bf8-8a0d-4fbd-8bde-adc0ecfb00a3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/6b2ab96197c0c08f79b22729","status":200,"duration":1,"requestId":"9f8b287b-176b-4d96-be3a-5025d6272ceb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":10,"requestId":"882569aa-a588-404d-ac3a-32e498e47e12"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/6b2ab96197c0c08f79b22742","status":200,"duration":1,"requestId":"2fb12577-5302-46d6-9b51-10a07ee524e8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/6b2ab96197c0c08f79b22749","status":404,"duration":1,"requestId":"fb0848f3-094f-451c-a31d-f530297f26bb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/6b2ab96197c0c08f79b2274e","status":401,"duration":0,"requestId":"a8cb3adb-864b-4170-82cc-2f2c82964125"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/no-es-un-id","status":400,"duration":1,"requestId":"cb6c3785-1620-4466-9cb1-05cdc709cbe7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"77d0632f-55e4-4c62-8486-712ee31715a1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/stock-adjustments/6b2ab96197c0c08f79b2275c","status":200,"duration":1,"requestId":"8d207936-849c-4b82-8944-32a3df7735e0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":10,"requestId":"4d03be5f-a7f9-42d5-ab37-80e2092531d9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/stock-adjustments/6b2ab96197c0c08f79b2276b","status":404,"duration":1,"requestId":"50f9492b-b7f5-4c6f-b761-c0d1bae0a2f7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":10,"requestId":"66173e0e-91bb-4bd0-9aa3-a9b34b73ab39"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PATCH","path":"/api/stock-adjustments/6b2ab96197c0c08f79b2277b","status":404,"duration":1,"requestId":"e438f4c0-4cab-49c3-abde-321901c7cdb3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/stock-adjustments","status":201,"duration":9,"requestId":"7d052733-8a23-438b-b8d6-c88f6db313c3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"DELETE","path":"/api/stock-adjustments/6b2ab96197c0c08f79b2278b","status":404,"duration":1,"requestId":"f003679d-38a2-4d7d-b5a1-972a6d667d0c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+PASS src/__tests__/orders.spec.ts
+  ● Console
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":401,"duration":7,"requestId":"6eda4c38-7de5-43e2-9623-d0dd585b198a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":401,"duration":1,"requestId":"cb8b656d-71e8-45d6-9bce-3c4872774469"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab964f0c7ee0b6b51db44","status":401,"duration":1,"requestId":"d16c079f-463b-487b-934e-4756e545fcdc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab964f0c7ee0b6b51db47/confirm","status":401,"duration":0,"requestId":"fe19bf1e-97f0-4dad-ab9a-b3a451656d93"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":401,"duration":0,"requestId":"c40dbc24-419b-4b62-a330-608ad6e15ce5"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":401,"duration":1,"requestId":"cc3d077e-ea50-415f-8c8f-0a1a7406fb86"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab964f0c7ee0b6b51db51","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":26,"requestId":"5a03fc45-8df0-4f98-9cfb-e1950a223108"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab964f0c7ee0b6b51db5a","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"d808991b-93ca-4246-8b67-eee032447a8c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab964f0c7ee0b6b51db61","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"f399410c-68ce-4074-9f83-00469bd84905"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab964f0c7ee0b6b51db69","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"f8b431d2-0e91-4208-93b6-142b558c3917"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.error
+      {"level":"error","event":"unexpected_error","method":"POST","path":"/api/orders","requestId":"21a08046-3088-4b0b-a7ac-625c044aae5d","error":{"name":"Error","stack":["at Object.<anonymous> (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/src/__tests__/orders.spec.ts:223:43)","at Promise.then.completed (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:298:28)","at new Promise (<anonymous>)","at callAsyncCircusFn (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:231:10)","at _callCircusTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:316:40)","at processTicksAndRejections (node:internal/process/task_queues:105:5)","at _runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:252:3)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:126:9)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:121:9)","at run (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:71:3)","at runAndTransformResultsToJestFormat (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)","at jestAdapter (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)","at runTestInternal (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:367:16)","at runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:444:34)"]}}
+
+      76 |   // Error no previsto: se registra sin el cuerpo de la petición ni el mensaje del error
+      77 |   // (R4-OBS-3) y nunca se exponen detalles internos
+    > 78 |   console.error(
+         |           ^
+      79 |     JSON.stringify({
+      80 |       level: 'error',
+      81 |       event: 'unexpected_error',
+
+      at error (src/middlewares/errorHandler.middleware.ts:78:11)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:71:5)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at node_modules/express/lib/router/index.js:646:15
+      at next (node_modules/express/lib/router/index.js:265:14)
+      at next (node_modules/express/lib/router/route.js:141:14)
+      at next (src/controllers/OrderController.ts:403:7)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":500,"duration":16,"requestId":"21a08046-3088-4b0b-a7ac-625c044aae5d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"f84ff684-7a57-42f4-8ac2-98d4be9b5280"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":1,"requestId":"c7c5911b-e385-494a-bb0a-436d68cee388"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"ef77be04-deeb-4957-9773-226ed6e34111"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab964f0c7ee0b6b51db82","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"8f3bf0a6-7dde-44b2-95dd-7f3be5aed1e4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"673ed878-ceb2-4887-b359-c650914547d1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"db1cba3f-70c2-443c-a510-5f505c73044e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":1,"requestId":"49dd6c0c-48f2-46b6-82dd-601ebc00cd11"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"0854486f-f550-4c62-a8f6-ac35c911843c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"d0b98777-f5c4-45de-b04e-dea3d273c7aa"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":1,"requestId":"066047b6-d937-4173-a04d-5783b241c77e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"190fc890-4001-4739-991b-e2ad9bcf93c6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"0bbeb509-bd5d-43cf-86da-9f4c0f3713c2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":1,"requestId":"93f78d68-faa9-4a98-944d-bad7e543871e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":1,"requestId":"90fe361b-d05c-4252-b57e-0a085fc08d92"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":400,"duration":0,"requestId":"9d942731-1ae6-4614-abfa-c2ab428579c0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":409,"duration":1,"requestId":"50d97ca2-2d04-47e3-8e59-ae373c48fd7f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":404,"duration":2,"requestId":"d306dcc5-079f-4716-8ef5-19d05dd14c4f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":404,"duration":2,"requestId":"075fbdc3-15d6-491d-8d98-a5b1013abe55"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dbea","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"d0290b4f-acc6-4bae-8556-7549dd566c70"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dbed","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"b1ef16ca-f8a1-41e0-ae0f-a2416290cf82"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dbf0","customerId":"customer-B-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"ce8d847c-d9a2-4cd3-ae56-d51fb067e283"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":200,"duration":4,"requestId":"62508532-fc42-46d6-9304-737defc195bd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dbf9","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"993fce07-81df-4433-9af8-eea59c7f7e23"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dbfc","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"87bff425-4f03-48a8-9f25-60f35ae30690"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":200,"duration":2,"requestId":"54697614-ab03-4220-80b4-fef8d84e8613"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":200,"duration":2,"requestId":"904324ee-705c-4f9f-9057-66888962a759"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc09","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"7ee7c489-df3c-40ea-8e58-2f67ad302c29"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc0c","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"64991376-d27a-42bb-83a4-51ec0c3e4f8a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc0f","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"b451db6e-c445-4c20-a609-f267c710d037"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc12","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"de05c0c3-89db-4d47-8431-8dc3275edd07"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc15","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"91a3dd76-938d-4776-86b8-a91dfa0cd429"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":200,"duration":2,"requestId":"d5b8f1ed-cab7-474c-a4f0-47df6e6a97b8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":200,"duration":1,"requestId":"b0c6c5bf-2982-4e8d-aea2-04f3b10770bd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":0,"requestId":"fabc2bd3-7878-481f-84bd-8f75b5e62345"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":1,"requestId":"a626ee0e-977b-420b-8165-949d7a5ab18e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":0,"requestId":"be35896a-2011-42aa-82a5-dc5ffa571931"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc28","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"e9882f69-08d5-4031-817e-7bc42532947b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dc28","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc28/confirm","status":200,"duration":27,"requestId":"e3f63f74-1b01-44f3-a103-9733e094b2d2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":200,"duration":2,"requestId":"2749104c-68bb-4828-b010-11f84926296e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.error
+      {"level":"error","event":"unexpected_error","method":"GET","path":"/api/orders","requestId":"32cde05e-40f5-4cf9-832a-06c62453a56f","error":{"name":"Error","stack":["at Object.<anonymous> (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/src/__tests__/orders.spec.ts:623:51)","at Promise.then.completed (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:298:28)","at new Promise (<anonymous>)","at callAsyncCircusFn (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:231:10)","at _callCircusTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:316:40)","at processTicksAndRejections (node:internal/process/task_queues:105:5)","at _runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:252:3)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:126:9)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:121:9)","at run (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:71:3)","at runAndTransformResultsToJestFormat (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)","at jestAdapter (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)","at runTestInternal (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:367:16)","at runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:444:34)"]}}
+
+      76 |   // Error no previsto: se registra sin el cuerpo de la petición ni el mensaje del error
+      77 |   // (R4-OBS-3) y nunca se exponen detalles internos
+    > 78 |   console.error(
+         |           ^
+      79 |     JSON.stringify({
+      80 |       level: 'error',
+      81 |       event: 'unexpected_error',
+
+      at error (src/middlewares/errorHandler.middleware.ts:78:11)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:71:5)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at node_modules/express/lib/router/index.js:646:15
+      at next (node_modules/express/lib/router/index.js:265:14)
+      at next (node_modules/express/lib/router/route.js:141:14)
+      at next (src/controllers/OrderController.ts:419:7)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":500,"duration":0,"requestId":"32cde05e-40f5-4cf9-832a-06c62453a56f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc38","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":8,"requestId":"9d8d8a9b-fc1b-4f54-9216-5199fe115cbc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc38","status":200,"duration":1,"requestId":"04b52ed1-4ece-4d3a-8142-d36e4310330a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/not-valid-id","status":400,"duration":0,"requestId":"a4677a1f-e3d6-4fa8-a9ed-633b05f893d3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc3f","status":400,"duration":0,"requestId":"df62f085-36d1-4eaa-b588-72e9c960eb94"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc42","status":404,"duration":1,"requestId":"1a0649bf-ff23-4153-973e-71321a90fe76"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc49","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":8,"requestId":"cb70cb73-7cab-48fd-bfdb-2bec62ea5fe7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc49","status":403,"duration":2,"requestId":"71a4891e-c206-4ae6-b905-06d00d8cf9e7"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc51","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"2b8df6d1-62c6-4a9b-90a9-38aea0b44081"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dc51","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc51/confirm","status":200,"duration":11,"requestId":"295a61dc-d4fa-484f-a817-4a29bd3a83b3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc51","status":200,"duration":1,"requestId":"9461bd34-6854-40cb-9eab-2e678c17feee"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.error
+      {"level":"error","event":"unexpected_error","method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc5b","requestId":"452650e1-282f-4eaa-8db9-3c1c7ccbc9cb","error":{"name":"Error","stack":["at Object.<anonymous> (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/src/__tests__/orders.spec.ts:733:45)","at Promise.then.completed (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:298:28)","at new Promise (<anonymous>)","at callAsyncCircusFn (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:231:10)","at _callCircusTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:316:40)","at processTicksAndRejections (node:internal/process/task_queues:105:5)","at _runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:252:3)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:126:9)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:121:9)","at run (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:71:3)","at runAndTransformResultsToJestFormat (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)","at jestAdapter (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)","at runTestInternal (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:367:16)","at runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:444:34)"]}}
+
+      76 |   // Error no previsto: se registra sin el cuerpo de la petición ni el mensaje del error
+      77 |   // (R4-OBS-3) y nunca se exponen detalles internos
+    > 78 |   console.error(
+         |           ^
+      79 |     JSON.stringify({
+      80 |       level: 'error',
+      81 |       event: 'unexpected_error',
+
+      at error (src/middlewares/errorHandler.middleware.ts:78:11)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:71:5)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at node_modules/express/lib/router/index.js:646:15
+      at next (node_modules/express/lib/router/index.js:265:14)
+      at next (node_modules/express/lib/router/route.js:141:14)
+      at next (src/controllers/OrderController.ts:433:7)
+
+    console.log
+      {"method":"GET","path":"/api/orders/6b2ab965f0c7ee0b6b51dc5b","status":500,"duration":0,"requestId":"452650e1-282f-4eaa-8db9-3c1c7ccbc9cb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc61","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"13836e42-8773-44fc-8893-4bdf762e9995"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dc61","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc61/confirm","status":200,"duration":11,"requestId":"afbdb3ec-f921-450c-99c5-616926d87faf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/not-valid-id/confirm","status":400,"duration":1,"requestId":"6b5e9915-8b2b-4024-b857-fd30152e72bf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc6d/confirm","status":400,"duration":0,"requestId":"db039bfb-4b80-4bf9-9b2e-ffc57b0e150f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc70/confirm","status":404,"duration":1,"requestId":"97ac4ba2-9f9f-4f4e-a363-e055619ad9ef"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc77","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":8,"requestId":"aad40279-6b30-466f-9baa-c8c3f37699b8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc77/confirm","status":403,"duration":2,"requestId":"f48d22c9-0606-4ae6-b6ab-e498cc7ddfea"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc7f","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"dd520ba8-12ae-4d58-a1bd-5c6cf8f07ad6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"stock_insufficient","orderId":"6b2ab965f0c7ee0b6b51dc7f","customerId":"customer-A-test","insufficient":[{"productId":"6b2ab965f0c7ee0b6b51dc7c","requested":5,"available":2}]}
+
+      at log (src/services/OrderService.ts:306:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc7f/confirm","status":409,"duration":4,"requestId":"4b85ae2d-d694-49a1-8191-3caed40fd2a1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dc8b","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"ffa0207d-2091-401c-b052-76bbf5557661"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dc8b","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc8b/confirm","status":200,"duration":13,"requestId":"3307bf8d-4570-4b45-a3ce-d3521b24afff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.error
+      {"level":"error","event":"unexpected_error","method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc94/confirm","requestId":"96bf9767-adb1-43e9-b0da-1a111fdc029f","error":{"name":"Error","stack":["at Object.<anonymous> (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/src/__tests__/orders.spec.ts:865:45)","at Promise.then.completed (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:298:28)","at new Promise (<anonymous>)","at callAsyncCircusFn (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/utils.js:231:10)","at _callCircusTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:316:40)","at processTicksAndRejections (node:internal/process/task_queues:105:5)","at _runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:252:3)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:126:9)","at _runTestsForDescribeBlock (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:121:9)","at run (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/run.js:71:3)","at runAndTransformResultsToJestFormat (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)","at jestAdapter (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)","at runTestInternal (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:367:16)","at runTest (/Users/jcoboc/Desktop/ProyectosClaude/ide-mcp/proyectoGreen/api/node_modules/jest-runner/build/runTest.js:444:34)"]}}
+
+      76 |   // Error no previsto: se registra sin el cuerpo de la petición ni el mensaje del error
+      77 |   // (R4-OBS-3) y nunca se exponen detalles internos
+    > 78 |   console.error(
+         |           ^
+      79 |     JSON.stringify({
+      80 |       level: 'error',
+      81 |       event: 'unexpected_error',
+
+      at error (src/middlewares/errorHandler.middleware.ts:78:11)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:71:5)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (node_modules/express/lib/router/index.js:326:13)
+      at node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (node_modules/express/lib/router/index.js:346:12)
+      at next (node_modules/express/lib/router/index.js:280:10)
+      at node_modules/express/lib/router/index.js:646:15
+      at next (node_modules/express/lib/router/index.js:265:14)
+      at next (node_modules/express/lib/router/route.js:141:14)
+      at next (src/controllers/OrderController.ts:447:7)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dc94/confirm","status":500,"duration":1,"requestId":"96bf9767-adb1-43e9-b0da-1a111fdc029f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dca5","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"53def914-6ade-4d98-93d8-4dfa72b514c9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dca5","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dca5/confirm","status":200,"duration":13,"requestId":"61c75382-dd17-4b4c-97cb-7ef99acaa068"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dca5","customerId":"customer-A-test","idempotent":true}
+
+      at log (src/services/OrderService.ts:282:19)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dca5/confirm","status":200,"duration":11,"requestId":"f22e5e3a-aa1b-41b0-a36e-a2861e12145b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dcb6","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"35346795-ec7d-43b7-bb80-c8bdcd169a3e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dcb6","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dcb6","customerId":"customer-A-test","idempotent":true}
+
+      at log (src/services/OrderService.ts:282:19)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dcb6/confirm","status":200,"duration":22,"requestId":"f5bfa556-54c5-492b-a557-837422e4bfcc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dcb6/confirm","status":200,"duration":28,"requestId":"21b174af-f1c4-4537-809f-3fceab5390af"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dcc7","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"1fe12fd9-9a3e-49b4-a33c-5161872e5e4e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dcca","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"ed1c8e19-5ec7-487f-9d72-f4c914e67606"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dcc7","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dcc7/confirm","status":200,"duration":14,"requestId":"014ad476-956e-46a3-b002-08de74acf4a1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"stock_insufficient","orderId":"6b2ab965f0c7ee0b6b51dcca","customerId":"customer-A-test","insufficient":[{"productId":"6b2ab965f0c7ee0b6b51dcc4","requested":3,"available":0}]}
+
+      at log (src/services/OrderService.ts:306:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dcca/confirm","status":409,"duration":17,"requestId":"78da5bd4-9fd2-4d95-8522-6f40919afb74"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dcde","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"997cca9e-1aee-485c-b1a4-5461b3cd7fad"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dce1","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":9,"requestId":"aacfcedb-a831-4d70-a30f-17595f357e39"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab965f0c7ee0b6b51dcde","customerId":"customer-A-test"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dcde/confirm","status":200,"duration":13,"requestId":"4214e802-5aad-448c-87bd-2e70c236ac6b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"stock_insufficient","orderId":"6b2ab965f0c7ee0b6b51dce1","customerId":"customer-A-test","insufficient":[{"productId":"6b2ab965f0c7ee0b6b51dcdb","requested":3,"available":0}]}
+
+      at log (src/services/OrderService.ts:306:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dce1/confirm","status":409,"duration":3,"requestId":"a1dcd6a3-58f6-4930-96f6-8b6ec71553e1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":500,"duration":1,"requestId":"bb82c45c-9608-479e-9f89-98a1a4820fc6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dcf6","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"f6ddbc5f-0215-4b40-ac07-da05773d98fe"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab965f0c7ee0b6b51dcfd","customerId":"customer-A-test"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"method":"POST","path":"/api/orders","status":201,"duration":7,"requestId":"c3c93957-98ce-4c68-8ed7-e60ee9c563f3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/orders/6b2ab965f0c7ee0b6b51dcfd/confirm","status":500,"duration":5,"requestId":"60cecd36-265e-4e0d-abba-a18a2409f525"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":0,"requestId":"0c8645c5-c886-4e28-bfe3-180849c60af0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":1,"requestId":"f93cf294-9e54-42dd-b7a1-cdafccb35c15"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":0,"requestId":"64b5840a-48a8-49b6-9fc0-51abe7c00c3e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/orders","status":400,"duration":0,"requestId":"ff8d0531-b449-4d6e-86d2-f3e94dc3326d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+PASS src/__tests__/executives.spec.ts
+  ● Console
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":20,"requestId":"7af86299-99fd-40eb-8ea6-620de4420d33"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"0454137d-9fe0-40a9-b0e1-5a3d9df28347"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"b1979c44-f4c0-4f4f-8792-a0f916d6799f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"6075da48-07c1-4879-ad1c-05ceb229544f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"355073af-8865-4b02-ad25-dd2257a1eeee"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"379c282f-e66f-4189-8e99-e9d5f1d762a0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"d754da57-65e2-425f-84bd-4bd0843106ff"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"4a927f23-be10-469a-8f9c-42eddc63da59"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":401,"duration":0,"requestId":"26937784-bb81-4c38-a45a-bfb65adafb74"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":401,"duration":0,"requestId":"9a7e2a5b-b225-4a15-a57c-56913e06a011"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":401,"duration":1,"requestId":"957cdeed-2879-4d52-a9c2-68b50dcdac03"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":401,"duration":1,"requestId":"2b1a77ac-5293-4c83-95dc-6d586485be42"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":401,"duration":0,"requestId":"307a39dd-8aad-4f98-954b-2786f2ddf656"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":401,"duration":0,"requestId":"3acd4706-fe05-41d5-9c2d-811d48c685d5"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/executives","status":401,"duration":0,"requestId":"a6b98376-3613-4d48-8fea-a9b297f7df10"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"DELETE","path":"/api/executives","status":401,"duration":0,"requestId":"e23231b7-57bc-4c4d-b9d0-ac6d2c42f5f8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"PUT","path":"/api/executives","status":401,"duration":0,"requestId":"9ea56045-b778-4c06-8c9c-6fa572c6e54f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives/123","status":401,"duration":1,"requestId":"e68c27a3-9125-4508-84e3-73893f8c10f4"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/executives","status":401,"duration":0,"requestId":"42898305-12a3-475b-ad1a-6a83c8eb81d6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"POST","path":"/api/executives","status":404,"duration":5,"requestId":"32e22c1e-d423-4fb1-b82d-d50ab90f2d84"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives/123","status":404,"duration":1,"requestId":"ba46f4b7-00c3-4653-a916-58ea90bd30dd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"03e4b29e-8a12-4410-abfb-a0d4d84b675b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":3,"requestId":"3ba263e0-ca03-4b5e-90ff-bf06f71fb3d8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"4f559605-22a2-424d-8275-5226cd46cb05"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"b42dc434-d490-4145-aeab-c48a81eed349"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"734e6d74-a673-41fb-ac77-d38e12968fec"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"ae3a0b67-baf6-4dad-a2f3-ace0f72a7823"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"96664a97-68e0-47fb-a56a-1df08c074ddb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"afd71430-f0db-477d-8158-27d4c8f2f0c8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"404f8f85-2d84-43ab-bbb4-8c18407d189b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"5f764ea4-d363-4bb3-a0c1-c69ddfaf11c1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"aac84a1d-e162-43b6-bb87-5722f428a595"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"d3fbdfeb-dc0f-416b-bee9-5d543f87914e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"eea93549-bd7c-448b-85d1-8bede7956b46"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":3,"requestId":"a9ea471a-17fd-4851-9855-9b347c99b6b2"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"d811a459-d6a8-405c-86fb-2ec3035151fc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"03c2b7fd-913f-40c1-9860-a1becf59a5b3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"3221a73f-ac25-427f-9602-9b25f4cf620e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"33a2f628-ab1b-471a-bd3e-83ccfaa4dd5c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"8cffaf1f-df10-4006-9a0c-0868ef13eadf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"55f80396-c270-46d7-899f-e2644af1bd8d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"7b8fc258-8609-44bd-b29e-2ad6230a917f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"33ce84d3-4b40-47dd-97a1-d94dfa0756bc"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"d6dc5e4e-42fa-45ec-91e8-85d1538f3924"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"05be251d-4c11-4e43-bb3e-c31b9b7cecbd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"dcfe1548-1baa-4f3f-9e40-30d6a6a22ede"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"2356ad10-0058-4a35-817b-3105452eadba"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"10358c39-1c3a-4021-9844-3b9c1eb67739"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"40dd6169-eb9c-4507-bca7-a2bdbefa9cb6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"10904491-d27a-4520-96d6-c2ed10beac61"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":2,"requestId":"c613dae1-2994-41e8-b521-b291611848e8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"d1c7ea0d-bc24-4bad-91ef-6f0a7b20e85d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"d7a4352d-d45a-4add-a5d1-2369bf32c84f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"7b21c1b3-581e-46ec-8322-e11e1c5fbb82"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"5d37aa39-a3b6-4573-af54-eb0cac89f0ce"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"b1efb15b-a3be-426b-bb6e-4b6f67665bcf"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"4dc8fbc0-7600-488c-843f-aef5609c4773"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"9cd971c1-f968-4eb7-bebf-83eeffb85c13"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"022527a2-8ad9-4f84-a270-a61f663ebc34"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"85244745-7823-4202-9f18-69ed0aeddb16"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":200,"duration":1,"requestId":"968a0419-b23b-49c1-8255-a54d5738500c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"metric":"GET /api/executives p95 ms","p95":3.56}
+
+      at Object.<anonymous> (src/__tests__/executives.spec.ts:347:13)
+
+    console.log
+      {"method":"GET","path":"/api/executives","status":500,"duration":1,"requestId":"907c0566-5a17-436e-b0b0-1531d928e252"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+PASS src/__tests__/products.spec.ts
+  ● Console
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":8,"requestId":"d1f5f9b1-20e5-4e57-ace0-168d203010e1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":7,"requestId":"22a50d69-182d-45e1-830a-5627805e1a70"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"f317442b-d6f7-44aa-adc7-ff7eec6981b0"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"269b0a2b-4686-48c6-a95c-6d32ce9fbd2b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"c5f9ec48-8204-4f18-948b-e80164e4b218"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"837d4d0d-9a8e-4d97-8c65-1c53a6168cb3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"51f7994b-f397-4d62-afde-bad00afc1f87"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"12dc9765-8c58-4c12-ad9c-ca82b7cf02a3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"376571f1-d213-438b-9ed4-dcdb25508e87"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"ce0d5062-0c83-4134-9683-54896331d53c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"71f929cf-41fe-43a8-9ab3-0cd770408cfd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"034477d0-590d-4ed6-860b-4df3474b820a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"1b4dd419-aa82-4d96-b233-b69674e421e8"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"d077ac28-fe53-4cc7-b371-403e1e6582bd"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"2936a13f-11b0-4c65-9a70-a910edb29080"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"6984365b-adc6-42fa-852b-79a336697b45"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"c6e5dcbe-7194-4327-b965-af73d2487943"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"1738363b-73b7-413b-aba8-22db219a920e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"6ebc51b8-4e0e-415f-a213-6fb93aa6353d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"6972b2c3-ad6c-4f0e-aa09-9b466c630678"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"f589ff24-92df-48ca-b16c-1038bfc135eb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"9398e451-3947-4f7e-8fdd-ddddab541edb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"89ee8815-33c5-4753-b704-e1646957460a"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"0aae2636-e24d-449c-aca3-0d9458c0165e"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"af3daf7d-870f-46aa-abd1-7e92677ac5db"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"35166ffa-14fd-45df-8a29-686cd45724c3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"1d735c59-dcb1-4a9d-871e-d88131e1f232"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":1,"requestId":"03e63cef-f479-4996-885f-ed1127cee9a6"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"a04c0553-d6e1-46c4-b00b-ef81ad9d4901"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":1,"requestId":"049e1029-068b-4d9b-af2f-3c75335e0e5c"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"2e947653-2a1e-463f-aa04-6ac3300928ec"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"5552754f-c84b-4e2e-ae30-6e4bae81021b"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"65d6cb39-2b45-4702-9130-16ad153b6fe9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"20137b93-26f1-41d3-ad09-d924ad533a96"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"81f4f2c6-83c1-45da-a7fb-bc37b86c2b51"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":1,"requestId":"a134d157-8210-463c-8c4e-5071bcd04fe3"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"90dbf397-57f0-44c3-b500-9c8001fbf910"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"6638f312-0d4a-4d46-81c0-b22f56eddc12"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"469ebd2b-21e1-4afc-ae87-b699beaca4eb"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":2,"requestId":"f5688c89-c4e8-474a-b8b8-b8206298735d"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":1,"requestId":"e12e01e0-a8ae-4b70-a8fb-49fe0df0fa33"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"23297b2b-44e7-4d2a-8f7b-c9eaf77d3d88"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"f205a855-b7c1-457c-98c3-aa04e9c37135"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"fa76b570-9baf-42c7-81c0-01531fcd1521"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":200,"duration":3,"requestId":"2b9a80a4-1b13-471a-b4bd-e4494d6d665f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"e37f64c5-3e2c-49a1-bc24-f25d87e43983"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"d0d6569e-aa3a-40f0-8f34-c08b37eda8f1"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":0,"requestId":"65f60181-ad00-4098-87b5-009dcded6e15"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":400,"duration":1,"requestId":"e2371f80-34c6-4037-8650-18a536adc01f"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+    console.log
+      {"method":"GET","path":"/api/products","status":401,"duration":0,"requestId":"9063e934-a778-4145-a063-2e18d81ad9d9"}
+
+      at ServerResponse.log (src/middlewares/requestLogger.middleware.ts:17:13)
+
+PASS src/__tests__/customerMigration.spec.ts
+PASS src/__tests__/migration.spec.ts
+  ● Console
+
+    console.log
+      === Migration Log — WI-ORD-API-005 ===
+      Fecha: 2026-12-22T17:54:57.804Z
+      
+      Colecciones disponibles: products, orders
+      
+      Índices en la colección 'products':
+        - _id_: {"_id":1}
+        - sku_1: {"sku":1} [UNIQUE]
+        - active_1_name_1_sku_1: {"active":1,"name":1,"sku":1}
+        - active_1_name_1_sku_1_ci: {"active":1,"name":1,"sku":1}
+      
+      Índices en la colección 'orders':
+        - _id_: {"_id":1}
+        - code_1: {"code":1} [UNIQUE]
+        - customerId_1_createdAt_-1: {"customerId":1,"createdAt":-1}
+      
+      Resultado: OK — colecciones products y orders creadas con sus índices
+
+      at Object.<anonymous> (src/__tests__/migration.spec.ts:124:13)
+
+PASS src/__tests__/mongoUnitOfWork.spec.ts
+PASS src/__tests__/orderService.unit.spec.ts
+  ● Console
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab97451771878299e96aa","customerId":"customer-test-001"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab97451771878299e96ad","customerId":"customer-test-001"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"event":"order_created","orderId":"6b2ab97451771878299e96b2","customerId":"customer-test-001"}
+
+      at OrderService.log [as create] (src/services/OrderService.ts:179:17)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab97451771878299e96c7","customerId":"customer-test-001"}
+
+      at log (src/services/OrderService.ts:327:15)
+
+    console.log
+      {"event":"order_confirmed","orderId":"6b2ab97451771878299e96ca","customerId":"customer-test-001","idempotent":true}
+
+      at log (src/services/OrderService.ts:282:19)
+
+    console.log
+      {"event":"stock_insufficient","orderId":"6b2ab97451771878299e96d3","customerId":"customer-test-001","insufficient":[{"productId":"6b2ab97451771878299e96d2","requested":5,"available":2}]}
+
+      at log (src/services/OrderService.ts:306:17)
+
+PASS src/__tests__/evidence.spec.ts
+---------------------------------|---------|----------|---------|---------|-------------------------
+File                             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s       
+---------------------------------|---------|----------|---------|---------|-------------------------
+All files                        |   97.54 |     93.2 |   97.93 |   97.89 |                         
+ scripts                         |   92.45 |    80.76 |    87.5 |   91.83 |                         
+  evidence.js                    |   92.45 |    80.76 |    87.5 |   91.83 | 139-146                 
+ src                             |     100 |      100 |     100 |     100 |                         
+  app.ts                         |     100 |      100 |     100 |     100 |                         
+ src/config                      |     100 |      100 |     100 |     100 |                         
+  connectDB.ts                   |     100 |      100 |     100 |     100 |                         
+ src/controllers                 |   98.09 |      100 |     100 |   98.03 |                         
+  CustomerController.ts          |     100 |      100 |     100 |     100 |                         
+  ExecutiveController.ts         |     100 |      100 |     100 |     100 |                         
+  OrderController.ts             |     100 |      100 |     100 |     100 |                         
+  ProductController.ts           |      90 |      100 |     100 |      90 | 96                      
+  StockAdjustmentController.ts   |   95.65 |      100 |     100 |   95.23 | 122                     
+ src/lib                         |   96.38 |    87.75 |   97.29 |   96.85 |                         
+  MongoOrderRepository.ts        |   94.11 |     87.5 |     100 |   96.77 | 86                      
+  MongoUnitOfWork.ts             |     100 |      100 |     100 |     100 |                         
+  customerNormalization.ts       |     100 |      100 |     100 |     100 |                         
+  errors.ts                      |     100 |      100 |     100 |     100 |                         
+  obfuscate.ts                   |       0 |        0 |       0 |       0 | 4-8                     
+  safeErrorLog.ts                |     100 |    86.66 |     100 |     100 | 46-47                   
+  textSearch.ts                  |     100 |      100 |     100 |     100 |                         
+  transaction.ts                 |     100 |      100 |     100 |     100 |                         
+ src/middlewares                 |   98.55 |    93.54 |     100 |   98.52 |                         
+  authenticate.middleware.ts     |   96.29 |     87.5 |     100 |   96.29 | 47                      
+  errorHandler.middleware.ts     |     100 |      100 |     100 |     100 |                         
+  requestLogger.middleware.ts    |     100 |      100 |     100 |     100 |                         
+  withErrorDetails.middleware.ts |     100 |      100 |     100 |     100 |                         
+ src/models                      |     100 |      100 |     100 |     100 |                         
+  counter.ts                     |     100 |      100 |     100 |     100 |                         
+  customer.ts                    |     100 |      100 |     100 |     100 |                         
+  executive.ts                   |     100 |      100 |     100 |     100 |                         
+  idempotencyKey.ts              |     100 |      100 |     100 |     100 |                         
+  order.ts                       |     100 |      100 |     100 |     100 |                         
+  product.ts                     |     100 |      100 |     100 |     100 |                         
+  stockAdjustment.ts             |     100 |      100 |     100 |     100 |                         
+ src/routes                      |     100 |      100 |     100 |     100 |                         
+  api.routes.ts                  |     100 |      100 |     100 |     100 |                         
+ src/scripts                     |   94.04 |    82.75 |   83.33 |   96.25 |                         
+  seedExecutives.ts              |   94.04 |    82.75 |   83.33 |   96.25 | 169,174,208             
+ src/services                    |   96.53 |     90.6 |     100 |   97.05 |                         
+  CustomerService.ts             |   99.15 |    93.22 |     100 |   99.09 | 379                     
+  ExecutiveService.ts            |     100 |      100 |     100 |     100 |                         
+  OrderService.ts                |   99.03 |      100 |     100 |   98.97 | 209                     
+  ProductService.ts              |   95.65 |    69.23 |     100 |   95.34 | 141-142                 
+  StockAdjustmentService.ts      |    90.9 |    87.23 |     100 |   92.78 | 187,203,283-285,327-328 
+ src/validators                  |     100 |     98.4 |     100 |     100 |                         
+  customer.validator.ts          |     100 |    98.55 |     100 |     100 | 180                     
+  executive.validator.ts         |     100 |      100 |     100 |     100 |                         
+  order.validator.ts             |     100 |    97.61 |     100 |     100 | 40                      
+  product.validator.ts           |     100 |      100 |     100 |     100 |                         
+  stockAdjustment.validator.ts   |     100 |    98.03 |     100 |     100 | 38                      
+---------------------------------|---------|----------|---------|---------|-------------------------
+
+Test Suites: 11 passed, 11 total
+Tests:       458 passed, 458 total
+Snapshots:   0 total
+Time:        34.12 s, estimated 35 s
+Ran all test suites.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
